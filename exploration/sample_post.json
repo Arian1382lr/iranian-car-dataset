@@ -1,0 +1,1162 @@
+{
+  "sections": [
+    {
+      "section_name": "BREADCRUMB",
+      "widgets": [
+        {
+          "widget_type": "BREADCRUMB",
+          "data": {
+            "@type": "type.googleapis.com/widgets.BreadcrumbData",
+            "parent_items": [
+              {
+                "title": "وسایل نقلیه",
+                "action": {
+                  "type": "OPEN_POSTLIST_PAGE_GRPC",
+                  "payload": {
+                    "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                    "search_data": {
+                      "form_data": {
+                        "data": {
+                          "category": {
+                            "str": {
+                              "value": "vehicles"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "source_view": "CATEGORY_BREAD_CRUMB",
+                    "source_view_str": "CATEGORY_BREAD_CRUMB"
+                  }
+                }
+              },
+              {
+                "title": "خودرو",
+                "action": {
+                  "type": "OPEN_POSTLIST_PAGE_GRPC",
+                  "payload": {
+                    "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                    "search_data": {
+                      "form_data": {
+                        "data": {
+                          "category": {
+                            "str": {
+                              "value": "cars"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "source_view": "CATEGORY_BREAD_CRUMB",
+                    "source_view_str": "CATEGORY_BREAD_CRUMB"
+                  }
+                }
+              },
+              {
+                "title": "خودرو سواری و وانت",
+                "action": {
+                  "type": "OPEN_POSTLIST_PAGE_GRPC",
+                  "payload": {
+                    "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                    "search_data": {
+                      "form_data": {
+                        "data": {
+                          "category": {
+                            "str": {
+                              "value": "light"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "source_view": "CATEGORY_BREAD_CRUMB",
+                    "source_view_str": "CATEGORY_BREAD_CRUMB"
+                  }
+                }
+              },
+              {
+                "title": "پراید",
+                "action": {
+                  "type": "OPEN_POSTLIST_PAGE_GRPC",
+                  "payload": {
+                    "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                    "search_data": {
+                      "form_data": {
+                        "data": {
+                          "category": {
+                            "str": {
+                              "value": "light"
+                            }
+                          },
+                          "brand_model": {
+                            "repeated_string": {
+                              "value": [
+                                "Pride"
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "source_view": "CATEGORY_BREAD_CRUMB",
+                    "source_view_str": "CATEGORY_BREAD_CRUMB"
+                  }
+                }
+              },
+              {
+                "title": "131",
+                "action": {
+                  "type": "OPEN_POSTLIST_PAGE_GRPC",
+                  "payload": {
+                    "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                    "search_data": {
+                      "form_data": {
+                        "data": {
+                          "brand_model": {
+                            "repeated_string": {
+                              "value": [
+                                "Pride 131"
+                              ]
+                            }
+                          },
+                          "category": {
+                            "str": {
+                              "value": "light"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "source_view": "CATEGORY_BREAD_CRUMB",
+                    "source_view_str": "CATEGORY_BREAD_CRUMB"
+                  }
+                }
+              },
+              {
+                "title": "SX",
+                "action": {
+                  "type": "OPEN_POSTLIST_PAGE_GRPC",
+                  "payload": {
+                    "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                    "search_data": {
+                      "form_data": {
+                        "data": {
+                          "category": {
+                            "str": {
+                              "value": "light"
+                            }
+                          },
+                          "brand_model": {
+                            "repeated_string": {
+                              "value": [
+                                "Pride 131 SX"
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "source_view": "CATEGORY_BREAD_CRUMB",
+                    "source_view_str": "CATEGORY_BREAD_CRUMB"
+                  }
+                }
+              }
+            ],
+            "current_page_title": "پراید 131 cnj دوبرگ سند SX",
+            "padded": true
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "TITLE",
+      "widgets": [
+        {
+          "widget_type": "LEGEND_TITLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.LegendTitleRowData",
+            "title": "پراید 131 cnj دوبرگ سند SX",
+            "high_level_heading": true,
+            "padding": "NO_PADDING"
+          }
+        },
+        {
+          "widget_type": "EXPANDABLE_SECTION",
+          "data": {
+            "@type": "type.googleapis.com/widgets.ExpandableSectionData",
+            "widget_list": [
+              {
+                "widget_type": "DESCRIPTION_ROW",
+                "data": {
+                  "@type": "type.googleapis.com/widgets.DescriptionRowData",
+                  "text": "انتشار آگهی: ۱۶ آذر ۱۴۰۵، ۱۵:۲۷\nآخرین به‌روز‌رسانی: ۱۸ آذر ۱۴۰۵، ۱۰:۳۶",
+                  "is_primary": true,
+                  "small": true,
+                  "text_alignment": "RIGHT"
+                }
+              }
+            ],
+            "title": "۳ روز پیش در اصفهان، شهرک میلاد، خ مسجد فاطمه زهرا",
+            "icon": {}
+          }
+        },
+        {
+          "widget_type": "SELECTOR_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.SelectorRowData",
+            "title": "زنگ خطرهای قبل از معامله",
+            "action": {
+              "type": "LOAD_PAGE",
+              "payload": {
+                "@type": "type.googleapis.com/widgets.LoadPagePayload",
+                "title": "زنگ خطرهای قبل از معامله",
+                "widget_list": [
+                  {
+                    "widget_type": "INFO_BOX",
+                    "data": {
+                      "@type": "type.googleapis.com/widgets.InfoBoxData",
+                      "uuid": "light-fraud-alert-deposit-info-box",
+                      "component_type": "INFO",
+                      "text": "نمونه پیام: «چند نفر دیگه هم برای ماشین تماس گرفتن. اگه می‌خواید براتون نگهش دارم، یه مبلغی بیعانه واریز کنید.»",
+                      "title": "قبل از بازدید خودرو، واریز بیعانه ممنوع!"
+                    },
+                    "uid": "light-fraud-alert-deposit-info-box"
+                  },
+                  {
+                    "widget_type": "INFO_BOX",
+                    "data": {
+                      "@type": "type.googleapis.com/widgets.InfoBoxData",
+                      "uuid": "light-fraud-alert-price-info-box",
+                      "component_type": "INFO",
+                      "text": "نمونه پیام: «فوری به پول نیاز دارم، برای همین ماشین رو خیلی پایین‌تر از قیمت بازار گذاشتم. فقط باید امروز معامله کنیم.»",
+                      "title": "قیمت خیلی پایین، یعنی خطر!"
+                    },
+                    "uid": "light-fraud-alert-price-info-box"
+                  },
+                  {
+                    "widget_type": "INFO_BOX",
+                    "data": {
+                      "@type": "type.googleapis.com/widgets.InfoBoxData",
+                      "uuid": "light-fraud-alert-support-info-box",
+                      "component_type": "POSITIVE",
+                      "text": "راه‌حل: هیچ‌وقت بیعانه رو مستقیم واریز نکن.<br/>به‌جاش می‌تونی از «بیعانه امن» استفاده کنی.<br/>اگه دربارهٔ نحوهٔ استفاده از بیعانه امن سؤالی داری، پشتیبان هوشمند دیوار همین الان کنارته.",
+                      "title": "با «بیعانه امن» خیالت راحته!"
+                    },
+                    "uid": "light-fraud-alert-support-info-box"
+                  }
+                ],
+                "sticky_widget": {
+                  "widget_type": "WIDE_BUTTON_BAR",
+                  "data": {
+                    "@type": "type.googleapis.com/widgets.WideButtonBarData",
+                    "button": {
+                      "title": "ارتباط با پشتیبان هوشمند",
+                      "action": {
+                        "type": "OPEN_WEB_PAGE",
+                        "payload": {
+                          "@type": "type.googleapis.com/widgets.OpenWebPagePayload",
+                          "link": "https://divar.ir/help/chat?cbd_cd_entry_source=trust_alerts_light&cbd_cd_problem_data=post_token%3DwaW45uv-&cbd_cd_problem_subject=trust_alerts&cbd_open_new_conversation=true"
+                        }
+                      }
+                    }
+                  }
+                },
+                "slug": "light-fraud-alert",
+                "presentation": {
+                  "is_new_flow": true
+                }
+              }
+            },
+            "has_divider": true,
+            "icon": {
+              "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/warning.png",
+              "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/warning.png",
+              "icon_name": "WARNING",
+              "icon_color": "ICON_SECONDARY"
+            },
+            "has_arrow": true,
+            "last_notification_date": "0001-01-01T00:00:00Z"
+          },
+          "action_log": {
+            "server_side_info": {
+              "info": {
+                "@type": "type.googleapis.com/action_log.PostWarningInfo",
+                "post_token": "waW45uv-"
+              },
+              "item_type": {
+                "type": "POST_WARNING"
+              }
+            },
+            "enabled": true
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "DESCRIPTION",
+      "widgets": [
+        {
+          "widget_type": "TITLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.TitleRowData",
+            "text": "توضیحات",
+            "text_color": "TEXT_PRIMARY",
+            "text_type": "SECONDARY"
+          }
+        },
+        {
+          "widget_type": "DESCRIPTION_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.DescriptionRowData",
+            "text": "درود \nپراید هیدرولیک و ای بی اس sx، بیمه یکسال دوگانه سوز snj ، رینگ و لاستیک اسپرت،کولر و بخاری روشن ، فنی عالی و بی‌صدا، گلگیر و کاپوت بخاطر آفتاب سوختگی آبرنگ اصل شاسی ها سالم ، رخ خیلی زیبا ،داخل کابین بسیار تمیز ، پخش فلش خور برای اسنپ یا مسافرت عالیه  تخفیف جزئی پای قولنامه، ماشین خیرداریه انشالا قسمت هر کسی شد خیرشو ببینه.\nیا حق",
+            "is_primary": true,
+            "text_alignment": "RIGHT"
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "IMAGE",
+      "widgets": [
+        {
+          "widget_type": "IMAGE_CAROUSEL",
+          "data": {
+            "@type": "type.googleapis.com/widgets.ImageCarouselData",
+            "items": [
+              {
+                "image": {
+                  "url": "https://s100.divarcdn.com/static/videos/thumbnails/thumbnail/7c3b19ee-1edf-49d2-87fe-9e02cb394d46.jpg",
+                  "alt": "پراید 131 cnj دوبرگ سند SX|خودرو سواری و وانت|اصفهان, شهرک میلاد|دیوار"
+                },
+                "video_url": "https://video1.divarcdn.com/static/videos/post/7/7c3b19ee-1edf-49d2-87fe-9e02cb394d46/video.mp4",
+                "action_log": {
+                  "server_side_info": {
+                    "info": {
+                      "@type": "type.googleapis.com/action_log.PostVideoInfo",
+                      "post_token": "waW45uv-",
+                      "video_url": "https://video1.divarcdn.com/static/videos/post/7/7c3b19ee-1edf-49d2-87fe-9e02cb394d46/video.mp4",
+                      "index_in_slider": 1
+                    },
+                    "item_type": {
+                      "type": "POST_VIDEO"
+                    }
+                  },
+                  "enabled": true
+                },
+                "seo": {
+                  "name": "پراید 131 cnj دوبرگ سند SX",
+                  "upload_date": "2026-12-07T11:57:51.130196Z"
+                }
+              },
+              {
+                "image": {
+                  "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/Jg6ACpdSt5ufci_WAxgTfw/173aa6c4-5482-4155-8781-0c113a1afbcb.webp",
+                  "alt": "پراید 131 cnj دوبرگ سند SX|خودرو سواری و وانت|اصفهان, شهرک میلاد|دیوار",
+                  "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/BNgLSg3OQJ63hyJuvuDoYg/173aa6c4-5482-4155-8781-0c113a1afbcb.webp"
+                }
+              },
+              {
+                "image": {
+                  "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/L0ozNP8D93JNUrWi2lC1vA/7afc9754-2c38-4194-a412-f458f7e83bfc.webp",
+                  "alt": "پراید 131 cnj دوبرگ سند SX|خودرو سواری و وانت|اصفهان, شهرک میلاد|دیوار",
+                  "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/xUZlA2Yf0uEJpt-R2IK_Rw/7afc9754-2c38-4194-a412-f458f7e83bfc.webp"
+                }
+              },
+              {
+                "image": {
+                  "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/g6-50jdYF-HcSBREuNRWLQ/070c0b97-21c7-431a-95dd-d51908741d3a.webp",
+                  "alt": "پراید 131 cnj دوبرگ سند SX|خودرو سواری و وانت|اصفهان, شهرک میلاد|دیوار",
+                  "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/NzkDbZV_IW_N3usenRa8Jg/070c0b97-21c7-431a-95dd-d51908741d3a.webp"
+                }
+              },
+              {
+                "image": {
+                  "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/pHF0PUhDJAHE_vEmE0AAwg/d90259f4-0cbc-4128-9e77-6e3db0713a5a.webp",
+                  "alt": "پراید 131 cnj دوبرگ سند SX|خودرو سواری و وانت|اصفهان, شهرک میلاد|دیوار",
+                  "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/EqbgIaa4vBeR2mrOQQKV1A/d90259f4-0cbc-4128-9e77-6e3db0713a5a.webp"
+                }
+              },
+              {
+                "image": {
+                  "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/Cq1U6pY9eY7ZSBPUz-RYIA/b611e24c-1c76-4386-8a29-cb26697023f7.webp",
+                  "alt": "پراید 131 cnj دوبرگ سند SX|خودرو سواری و وانت|اصفهان, شهرک میلاد|دیوار",
+                  "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/iLp6eUlZYNL7KrliNB3b-g/b611e24c-1c76-4386-8a29-cb26697023f7.webp"
+                }
+              },
+              {
+                "image": {
+                  "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/pYz1kK78_kcrgQjzo5u-GA/4f6f53f2-c2f2-4b8c-8468-eb6bf59e32a8.webp",
+                  "alt": "پراید 131 cnj دوبرگ سند SX|خودرو سواری و وانت|اصفهان, شهرک میلاد|دیوار",
+                  "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/892ywOzRiqTHQQGHYl7ssA/4f6f53f2-c2f2-4b8c-8468-eb6bf59e32a8.webp"
+                }
+              },
+              {
+                "image": {
+                  "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/LRWQwcV0FkPf0aNbMnz6kw/f9a7bc51-8d55-49a8-8226-6ee2f26fffc8.webp",
+                  "alt": "پراید 131 cnj دوبرگ سند SX|خودرو سواری و وانت|اصفهان, شهرک میلاد|دیوار",
+                  "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/OuKqSM6105WEyzGkwfnOgQ/f9a7bc51-8d55-49a8-8226-6ee2f26fffc8.webp"
+                }
+              },
+              {
+                "image": {
+                  "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/WSC8VUn5HnPwTgMBBWhbTw/d942949f-a07d-4963-afdd-34a5433f3e45.webp",
+                  "alt": "پراید 131 cnj دوبرگ سند SX|خودرو سواری و وانت|اصفهان, شهرک میلاد|دیوار",
+                  "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/7oaUAoQQ3lG78TUR4EkQrg/d942949f-a07d-4963-afdd-34a5433f3e45.webp"
+                }
+              },
+              {
+                "image": {
+                  "url": "https://s100.divarcdn.com/static/photo/neda/webp_post/AiRezDpJd4F1SfWmDqM_cQ/d55a5ebe-8298-46fe-b801-8a8ea695c4e7.webp",
+                  "alt": "پراید 131 cnj دوبرگ سند SX|خودرو سواری و وانت|اصفهان, شهرک میلاد|دیوار",
+                  "thumbnail_url": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/nPo8wU_ryjld48LutOtjGw/d55a5ebe-8298-46fe-b801-8a8ea695c4e7.webp"
+                }
+              }
+            ],
+            "image_aspect_ratio": {
+              "dynamic_aspect_ratio": {
+                "height": 3,
+                "width": 4
+              }
+            },
+            "has_preview": true,
+            "has_thumbnails": true
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "LIST_DATA",
+      "widgets": [
+        {
+          "widget_type": "GROUP_INFO_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.GroupInfoRow",
+            "items": [
+              {
+                "title": "کارکرد",
+                "value": "۱۸۰,۰۰۰"
+              },
+              {
+                "title": "مدل (سال تولید)",
+                "value": "۱۳۹۰ - ۲۰۱۱"
+              },
+              {
+                "title": "رنگ",
+                "value": "مسی"
+              }
+            ],
+            "has_divider": true
+          }
+        },
+        {
+          "widget_type": "UNEXPANDABLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+            "title": "برند و مدل",
+            "value": "پراید 131 SX",
+            "action": {
+              "type": "OPEN_POSTLIST_PAGE_GRPC",
+              "payload": {
+                "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                "search_data": {
+                  "form_data": {
+                    "data": {
+                      "category": {
+                        "str": {
+                          "value": "light"
+                        }
+                      },
+                      "brand_model": {
+                        "repeated_string": {
+                          "value": [
+                            "Pride 131 SX"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                },
+                "source_view": "POST_VIEW_LIST_DATA_ITEM",
+                "tooltip": "آگهی‌های بیشتر برای پراید 131 SX",
+                "source_view_str": "POST_VIEW_LIST_DATA_ITEM"
+              }
+            },
+            "has_divider": true
+          },
+          "action_log": {
+            "server_side_info": {
+              "info": {
+                "@type": "type.googleapis.com/action_log.PostViewListDataItemInfo",
+                "post_token": "waW45uv-",
+                "jli": {
+                  "category": {
+                    "value": "light"
+                  },
+                  "brand_model": {
+                    "value": [
+                      "Pride 131 SX"
+                    ]
+                  }
+                },
+                "field": "brand_model",
+                "value": "Pride 131 SX"
+              },
+              "item_type": {
+                "type": "POST_VIEW_LIST_DATA_ITEM"
+              }
+            },
+            "enabled": true
+          }
+        },
+        {
+          "widget_type": "UNEXPANDABLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+            "title": "مهلت بیمهٔ شخص ثالث",
+            "value": "۱۲ ماه",
+            "has_divider": true
+          }
+        },
+        {
+          "widget_type": "UNEXPANDABLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+            "title": "گیربکس",
+            "value": "دنده‌ای",
+            "has_divider": true
+          }
+        },
+        {
+          "widget_type": "UNEXPANDABLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+            "title": "نوع سوخت",
+            "value": "بنزین",
+            "has_divider": true
+          }
+        },
+        {
+          "widget_type": "UNEXPANDABLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+            "title": "قیمت پایه",
+            "value": "‏۸۷۰,۰۰۰,۰۰۰ تومان",
+            "has_divider": true
+          }
+        },
+        {
+          "widget_type": "SECTION_TITLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.SectionTitleRowData",
+            "title": "ارزیابی فروشنده",
+            "title_color": "TEXT_PRIMARY",
+            "padding": "ALT"
+          }
+        },
+        {
+          "widget_type": "SCORE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.ScoreRowData",
+            "title": "موتور",
+            "descriptive_score": "سالم",
+            "score_color": "TEXT_SECONDARY",
+            "has_divider": true,
+            "icon": {
+              "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/success_primary/v1/check_circle.png",
+              "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/success_primary/v1/check_circle.png",
+              "icon_name": "CHECK_CIRCLE",
+              "icon_color": "SUCCESS_PRIMARY"
+            }
+          }
+        },
+        {
+          "widget_type": "SCORE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.ScoreRowData",
+            "title": "وضعیت شاسی‌ها",
+            "descriptive_score": "سالم و پلمپ",
+            "score_color": "TEXT_SECONDARY",
+            "has_divider": true,
+            "icon": {
+              "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/success_primary/v1/check_circle.png",
+              "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/success_primary/v1/check_circle.png",
+              "icon_name": "CHECK_CIRCLE",
+              "icon_color": "SUCCESS_PRIMARY"
+            }
+          }
+        },
+        {
+          "widget_type": "SCORE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.ScoreRowData",
+            "title": "بدنه",
+            "descriptive_score": "سالم و بی‌خط و خش",
+            "score_color": "TEXT_SECONDARY",
+            "has_divider": true,
+            "icon": {
+              "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/success_primary/v1/check_circle.png",
+              "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/success_primary/v1/check_circle.png",
+              "icon_name": "CHECK_CIRCLE",
+              "icon_color": "SUCCESS_PRIMARY"
+            }
+          }
+        },
+        {
+          "widget_type": "SCORE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.ScoreRowData",
+            "title": "گیربکس",
+            "descriptive_score": "سالم و پلمپ",
+            "score_color": "TEXT_SECONDARY",
+            "has_divider": true,
+            "icon": {
+              "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/success_primary/v1/check_circle.png",
+              "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/success_primary/v1/check_circle.png",
+              "icon_name": "CHECK_CIRCLE",
+              "icon_color": "SUCCESS_PRIMARY"
+            }
+          }
+        },
+        {
+          "widget_type": "SELECTOR_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.SelectorRowData",
+            "title": "سایر ویژگی‌ها و امکانات",
+            "action": {
+              "type": "LOAD_MODAL_PAGE",
+              "payload": {
+                "@type": "type.googleapis.com/widgets.LoadModalPagePayload",
+                "modal_page": {
+                  "title": "ویژگی‌ها و امکانات",
+                  "widget_list": [
+                    {
+                      "widget_type": "DESCRIPTION_ROW",
+                      "data": {
+                        "@type": "type.googleapis.com/widgets.DescriptionRowData",
+                        "text": "آپشن‌ها و لوازم اضافی",
+                        "is_primary": true,
+                        "expandable": true,
+                        "padded": true,
+                        "preview_max_line": 4,
+                        "text_alignment": "RIGHT"
+                      }
+                    },
+                    {
+                      "widget_type": "WRAPPER_ROW",
+                      "data": {
+                        "@type": "type.googleapis.com/widgets.WrapperRowData",
+                        "chip_list": {
+                          "chips": [
+                            {
+                              "text": "رینگ اسپرت",
+                              "type": "ACTION",
+                              "small": true
+                            }
+                          ]
+                        },
+                        "padded": true
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "has_divider": true,
+            "icon": {},
+            "has_arrow": true,
+            "last_notification_date": "0001-01-01T00:00:00Z",
+            "fullwidth": true
+          },
+          "action_log": {
+            "server_side_info": {
+              "info": {
+                "@type": "type.googleapis.com/action_log.ViewPostFeaturesInfo",
+                "post_token": "waW45uv-"
+              },
+              "item_type": {
+                "type": "VIEW_POST_FEATURES"
+              }
+            },
+            "enabled": true
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "TAGS",
+      "widgets": [
+        {
+          "widget_type": "WRAPPER_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.WrapperRowData",
+            "chip_list": {
+              "chips": [
+                {
+                  "text": "خودرو سواری و وانت",
+                  "type": "ACTION",
+                  "action": {
+                    "type": "OPEN_POSTLIST_PAGE_GRPC",
+                    "payload": {
+                      "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                      "search_data": {
+                        "form_data": {
+                          "data": {
+                            "category": {
+                              "str": {
+                                "value": "light"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "source_view": "CATEGORY_BREAD_CRUMB",
+                      "source_view_str": "CATEGORY_BREAD_CRUMB"
+                    }
+                  }
+                },
+                {
+                  "text": "خودرو سواری و وانت در شهرک میلاد",
+                  "type": "ACTION",
+                  "action": {
+                    "type": "OPEN_POSTLIST_PAGE_GRPC",
+                    "payload": {
+                      "@type": "type.googleapis.com/widgets.OpenPostListPageGRPCPayload",
+                      "search_data": {
+                        "form_data": {
+                          "data": {
+                            "category": {
+                              "str": {
+                                "value": "light"
+                              }
+                            },
+                            "districts": {
+                              "repeated_string": {
+                                "value": [
+                                  "1442"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "source_view": "CATEGORY_BREAD_CRUMB",
+                      "source_view_str": "CATEGORY_BREAD_CRUMB"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "MAP",
+      "widgets": [
+        {
+          "widget_type": "MAP_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.MapRowData",
+            "location": {
+              "exact_data": {
+                "point": {
+                  "latitude": 32.72740439968,
+                  "longitude": 51.686343046014
+                }
+              }
+            },
+            "image_url": "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXIukTwdFSq3uQvSM7Df0DPpL3KY72CnwZIz3qSINFIeReQ=="
+          },
+          "action_log": {
+            "server_side_info": {
+              "info": {
+                "@type": "type.googleapis.com/action_log.MapInfo",
+                "post_token": "waW45uv-"
+              },
+              "item_type": {
+                "type": "MAP"
+              }
+            },
+            "enabled": true
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "NOTE",
+      "widgets": [
+        {
+          "widget_type": "NOTE",
+          "data": {
+            "@type": "type.googleapis.com/widgets.NoteData",
+            "title": "یادداشت من",
+            "button_title": "ویرایش یادداشت",
+            "post_token": "waW45uv-",
+            "icon_button": {
+              "icon": {
+                "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/more_vert.png",
+                "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/more_vert.png",
+                "icon_name": "MORE_VERT",
+                "icon_color": "ICON_SECONDARY"
+              },
+              "action": {
+                "type": "LOAD_MENU",
+                "payload": {
+                  "@type": "type.googleapis.com/widgets.LoadMenuPayload",
+                  "menu": {
+                    "items": [
+                      {
+                        "text": "ویرایش یادداشت",
+                        "icon": {
+                          "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/edit.png",
+                          "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/edit.png",
+                          "icon_name": "EDIT",
+                          "icon_color": "ICON_SECONDARY"
+                        },
+                        "action": {
+                          "type": "NOTE",
+                          "payload": {
+                            "@type": "type.googleapis.com/widgets.NotePayload",
+                            "post_token": "waW45uv-",
+                            "max_character_count": 256
+                          }
+                        },
+                        "alignment": "RIGHT"
+                      },
+                      {
+                        "text": "حذف یادداشت",
+                        "icon": {
+                          "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_primary/v1/trash_o.png",
+                          "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_primary/v1/trash_o.png",
+                          "icon_name": "TRASH_O",
+                          "icon_color": "ICON_PRIMARY"
+                        },
+                        "action": {
+                          "type": "MAKE_NETWORK_CALL",
+                          "payload": {
+                            "@type": "type.googleapis.com/widgets.MakeNetworkCallPayload",
+                            "grpc_request_path": "/yaad_v2.YaadV2/DeleteNoteV2",
+                            "rest_request_path": "/yaad/delete-note-v2",
+                            "request_data": {
+                              "@type": "type.googleapis.com/yaad_v2.DeleteNoteV2Request.RequestData",
+                              "token": "waW45uv-"
+                            },
+                            "needs_auth": true
+                          }
+                        },
+                        "alignment": "RIGHT",
+                        "state": "STATE_NEGATIVE"
+                      }
+                    ],
+                    "banner": {}
+                  },
+                  "display_type": "LOAD_MENU_DISPLAY_TYPE_BOTTOM_SHEET"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "STATIC",
+      "widgets": [
+        {
+          "widget_type": "SELECTOR_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.SelectorRowData",
+            "title": "گزارش آگهی",
+            "action": {
+              "type": "OPEN_FORM_PAGE",
+              "payload": {
+                "@type": "type.googleapis.com/widgets.OpenFormPagePayload",
+                "grpc_servicer": "/post_quality.PostQualityFeedback/GetFeedbackForm",
+                "request_data": {
+                  "@type": "type.googleapis.com/post_quality.GetFeedbackFormRequest.RequestData",
+                  "post_token": "waW45uv-"
+                },
+                "rest_request_path": "/v8/post-quality/feedback-form"
+              }
+            },
+            "has_divider": true,
+            "icon": {
+              "image_url_dark": "https://s100.divarcdn.com/static/imgs/widget-icons/dark/icon_secondary/v1/report.png",
+              "image_url_light": "https://s100.divarcdn.com/static/imgs/widget-icons/light/icon_secondary/v1/report.png",
+              "icon_name": "REPORT",
+              "icon_color": "ICON_SECONDARY"
+            },
+            "last_notification_date": "0001-01-01T00:00:00Z"
+          }
+        }
+      ]
+    }
+  ],
+  "share": {
+    "title": "پراید 131 cnj دوبرگ سند SX",
+    "web_url": "https://divar.ir/v/waW45uv-"
+  },
+  "seo": {
+    "title": "پراید 131 cnj دوبرگ سند SX در اصفهان - ۱۶ آذر ۱۴۰۵",
+    "description": "آگهی پراید 131 cnj دوبرگ سند SX در دیوار اصفهان",
+    "android_package_name": "ir.divar",
+    "android_app_url": "android-app://ir.divar/http/v/پراید 131 cnj دوبرگ سند SX/waW45uv-/",
+    "web_info": {
+      "title": "پراید 131 cnj دوبرگ سند SX",
+      "district_persian": "شهرک میلاد",
+      "city_persian": "اصفهان",
+      "category_slug_persian": "خودرو سواری و وانت"
+    },
+    "unavailable_after": "2027-01-07T15:27:51.130747",
+    "bread_crumb": [
+      {
+        "name": "پراید 131 SX",
+        "search_data": {
+          "form_data": {
+            "data": {
+              "category": {
+                "str": {
+                  "value": "light"
+                }
+              },
+              "districts": {
+                "repeated_string": {
+                  "value": [
+                    "1442"
+                  ]
+                }
+              },
+              "brand_model": {
+                "repeated_string": {
+                  "value": [
+                    "Pride 131 SX"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "name": "پراید 131",
+        "search_data": {
+          "form_data": {
+            "data": {
+              "brand_model": {
+                "repeated_string": {
+                  "value": [
+                    "Pride 131"
+                  ]
+                }
+              },
+              "category": {
+                "str": {
+                  "value": "light"
+                }
+              },
+              "districts": {
+                "repeated_string": {
+                  "value": [
+                    "1442"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "name": "پراید",
+        "search_data": {
+          "form_data": {
+            "data": {
+              "category": {
+                "str": {
+                  "value": "light"
+                }
+              },
+              "districts": {
+                "repeated_string": {
+                  "value": [
+                    "1442"
+                  ]
+                }
+              },
+              "brand_model": {
+                "repeated_string": {
+                  "value": [
+                    "Pride"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "name": "خودرو سواری و وانت",
+        "search_data": {
+          "form_data": {
+            "data": {
+              "category": {
+                "str": {
+                  "value": "light"
+                }
+              },
+              "districts": {
+                "repeated_string": {
+                  "value": [
+                    "1442"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "name": "خودرو",
+        "search_data": {
+          "form_data": {
+            "data": {
+              "districts": {
+                "repeated_string": {
+                  "value": [
+                    "1442"
+                  ]
+                }
+              },
+              "category": {
+                "str": {
+                  "value": "cars"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "name": "وسایل نقلیه",
+        "search_data": {
+          "form_data": {
+            "data": {
+              "category": {
+                "str": {
+                  "value": "vehicles"
+                }
+              },
+              "districts": {
+                "repeated_string": {
+                  "value": [
+                    "1442"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "name": "شهرک میلاد",
+        "search_data": {
+          "form_data": {
+            "data": {
+              "districts": {
+                "repeated_string": {
+                  "value": [
+                    "1442"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "name": "4",
+        "search_data": {
+          "form_data": {}
+        }
+      },
+      {
+        "name": "دیوار"
+      }
+    ],
+    "post_seo_schema": {
+      "color": "مسی",
+      "brand": {
+        "@type": "Brand",
+        "name": "پراید 131"
+      },
+      "image": "https://s100.divarcdn.com/static/photo/neda/webp_post/Jg6ACpdSt5ufci_WAxgTfw/173aa6c4-5482-4155-8781-0c113a1afbcb.webp",
+      "productionDate": "0",
+      "itemCondition": "https://schema.org/UsedCondition",
+      "vehicleTransmission": "manual",
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "IRR",
+        "price": "870000000"
+      },
+      "url": "https://divar.ir/v/پراید-131-cnj-دوبرگ-سند-sx/waW45uv-",
+      "model": "Pride 131 SX",
+      "web_info": {
+        "title": "پراید 131 cnj دوبرگ سند SX",
+        "city_persian": "اصفهان",
+        "district_persian": "شهرک میلاد",
+        "category_slug_persian": "خودرو سواری و وانت"
+      },
+      "name": "پراید 131 cnj دوبرگ سند SX",
+      "category": "light",
+      "mileageFromOdometer": {
+        "@type": "QuantitativeValue",
+        "value": "180000",
+        "unitCode": "KMT"
+      },
+      "vehicleModelDate": "621",
+      "@context": "https://schema.org",
+      "@type": "Car",
+      "vehicleIdentificationNumber": "G7MASA07FZJ7X1Z0D",
+      "knownVehicleDamages": "intact",
+      "description": "درود \nپراید هیدرولیک و ای بی اس sx، بیمه یکسال دوگانه سوز snj ، رینگ و لاستیک اسپرت،کولر و بخاری روشن ، فنی عالی و بی‌صدا، گلگیر و کاپوت بخاطر آفتاب سوختگی آبرنگ اصل شاسی ها سالم ، رخ خیلی زیبا ،داخل کابین بسیار تمیز ، پخش فلش خور برای اسنپ یا مسافرت عالیه  تخفیف جزئی پای قولنامه، ماشین خیرداریه انشالا قسمت هر کسی شد خیرشو ببینه.\nیا حق"
+    },
+    "image_url": "https://s100.divarcdn.com/static/photo/neda/post/lihgoeIXgi1T11aagZSodg/173aa6c4-5482-4155-8781-0c113a1afbcb.jpg"
+  },
+  "contact": {
+    "chat_enabled": true,
+    "action_log": {
+      "server_side_info": {
+        "info": {
+          "@type": "type.googleapis.com/action_log.ContactInfoInfo",
+          "post_token": "waW45uv-",
+          "method_name": "GetContactWeb",
+          "contact_uuid": "dc8a0fcc-8d0c-4d32-a817-7aa30b719bbd"
+        },
+        "item_type": {
+          "type": "CONTACT_INFO"
+        }
+      },
+      "enabled": true
+    },
+    "contact_uuid": "dc8a0fcc-8d0c-4d32-a817-7aa30b719bbd",
+    "chat_action_log": {
+      "server_side_info": {
+        "info": {
+          "@type": "type.googleapis.com/action_log.ContactMethodInfo",
+          "post_token": "waW45uv-",
+          "contact_method": "CHAT"
+        },
+        "item_type": {
+          "type": "CONTACT_METHOD"
+        }
+      },
+      "enabled": true
+    }
+  },
+  "city": {
+    "city_id": "4",
+    "name": "اصفهان",
+    "parent_id": "890",
+    "second_slug": "isfahan"
+  },
+  "category": "light"
+}
